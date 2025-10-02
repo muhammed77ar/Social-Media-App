@@ -160,3 +160,18 @@ div[class*="cl-internal-"][class*="1dauvpw"] {
 div[class*="cl-internal-"][class*="l2l775"] {
   display: none !important;
 }
+
+div[class*="cl-internal-"][class*="8hcl88"] {
+  display: none !important;
+}
+
+div[class*="cl-internal-"][class*="1hrscgw"] {
+  display: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar{
+  display: none; /* Chrome, Safari, Opera */
+}
+.no-scrollbar{
+  scrollbar-width: none; /* Firefox */
+}

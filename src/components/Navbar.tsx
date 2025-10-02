@@ -95,7 +95,7 @@ export default function Navbar() {
                   >
                     <Heart className="h-5 w-5" />
                   </a>
-                  <UserButton />
+                  <UserButton afterSignOutUrl="/sign-in" />
                 </div>
               </SignedIn>
               <SignedOut>
@@ -121,7 +121,7 @@ export default function Navbar() {
             <div className="md:hidden flex items-center space-x-2">
               <ClerkLoaded>
                 <SignedIn>
-                  <UserButton />
+                  <UserButton afterSignOutUrl="/sign-in" />
                 </SignedIn>
               </ClerkLoaded>
               <Button
@@ -228,24 +228,28 @@ export default function Navbar() {
               </SignedIn>
               <SignedOut>
                 <div className="space-y-3">
-                  <Button
-                    className="group w-full cursor-pointer rounded-full relative h-12 overflow-hidden overflow-x-hidden bg-[#38BDF8] px-8 py-2 text-neutral-50"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    <span className="relative z-10">Login</span>
-                    <span className="absolute inset-0 overflow-hidden rounded-md bg-[#38BDF8]">
-                      <span className="absolute left-0 aspect-square w-full origin-center -translate-x-full rounded-full bg-indigo-600 transition-all duration-500 group-hover:-translate-x-0 group-hover:scale-150"></span>
-                    </span>
-                  </Button>
-                  <Button
-                    className="group w-full cursor-pointer rounded-full relative h-12 overflow-hidden overflow-x-hidden bg-indigo-600 px-8 py-2 text-neutral-50"
-                    onClick={() => setIsMenuOpen(false)}
-                  >
-                    <span className="relative z-10">Sign Up</span>
-                    <span className="absolute inset-0 overflow-hidden rounded-md bg-indigo-600">
-                      <span className="absolute left-0 aspect-square w-full origin-center -translate-x-full rounded-full bg-[#38BDF8] transition-all duration-500 group-hover:-translate-x-0 group-hover:scale-150"></span>
-                    </span>
-                  </Button>
+                  <Link href="/sign-in">
+                    <Button
+                      className="group w-full cursor-pointer rounded-full relative h-12 overflow-hidden overflow-x-hidden bg-[#38BDF8] px-8 py-2 text-neutral-50"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      <span className="relative z-10">Login</span>
+                      <span className="absolute inset-0 overflow-hidden rounded-md bg-[#38BDF8]">
+                        <span className="absolute left-0 aspect-square w-full origin-center -translate-x-full rounded-full bg-indigo-600 transition-all duration-500 group-hover:-translate-x-0 group-hover:scale-150"></span>
+                      </span>
+                    </Button>
+                  </Link>
+                  <Link href="/sign-up">
+                    <Button
+                      className="group w-full cursor-pointer rounded-full relative h-12 overflow-hidden overflow-x-hidden bg-indigo-600 px-8 py-2 text-neutral-50"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      <span className="relative z-10">Sign Up</span>
+                      <span className="absolute inset-0 overflow-hidden rounded-md bg-indigo-600">
+                        <span className="absolute left-0 aspect-square w-full origin-center -translate-x-full rounded-full bg-[#38BDF8] transition-all duration-500 group-hover:-translate-x-0 group-hover:scale-150"></span>
+                      </span>
+                    </Button>
+                  </Link>
                 </div>
               </SignedOut>
             </ClerkLoaded>
